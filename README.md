@@ -164,7 +164,7 @@ The Spring PetClinic sample application is released under version 2.0 of the [Ap
 
 ## 启动命令
 `-Xmx256m
+-XX:MaxDirectMemorySize=200m
 -XX:StartFlightRecording=disk=true,maxsize=5000m,maxage=2d,settings=./default.jfc
 -XX:FlightRecorderOptions=maxchunksize=128m,repository=./,stackdepth=64
--XX:NativeMemoryTracking=summary
--Xlog:class+load,class+unload`
+-XX:NativeMemoryTracking=summary`

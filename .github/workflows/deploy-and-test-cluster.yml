@@ -2,11 +2,11 @@ name: Deploy and Test Cluster
 
 on:
   push:
-    branches: [main]
+    branches: [dev]
     paths:
       - 'k8s/**'
   pull_request:
-    branches: [main]
+    branches: [dev]
     paths:
       - 'k8s/**'
 
