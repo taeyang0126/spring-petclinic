@@ -23,6 +23,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 
 /**
  * Repository class for <code>Owner</code> domain objects All method names are compliant
@@ -73,5 +74,8 @@ public interface OwnerRepository extends JpaRepository<Owner, Integer> {
 	 * Returns all the owners from data store
 	 **/
 	Page<Owner> findAll(Pageable pageable);
+
+	@Query(nativeQuery = true, value = "select repeat('test', :count) as repearString")
+	String repeatString(@Param("count") int count);
 
 }

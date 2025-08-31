@@ -161,3 +161,10 @@ For additional details, please refer to the blog post [Hello DCO, Goodbye CLA: S
 ## License
 
 The Spring PetClinic sample application is released under version 2.0 of the [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
+
+## 启动命令
+`-Xmx256m
+-XX:StartFlightRecording=disk=true,maxsize=5000m,maxage=2d,settings=./default.jfc
+-XX:FlightRecorderOptions=maxchunksize=128m,repository=./,stackdepth=64
+-XX:NativeMemoryTracking=summary
+-Xlog:class+load,class+unload`
